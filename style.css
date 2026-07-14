@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html {
+    height: 100%;
+    width: 100%;
+    background-color: #d273cdc4;
+}
+
+#container{
+    height: inherit;
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main_container{
+    height: 100vh;
+    width: 50%;
+    background-color: antiquewhite;
+    padding: 2rem 3rem;
+    
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#heading{
+    color: rgb(160, 9, 110);
+}
+
+.input_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.input_container #inputBox
+{
+    height: 3rem;
+    width:  30rem;
+    padding-left: 1rem;
+    border-radius: 1rem;
+    border: 2px solid silver;
+    background-color: rgb(255, 255, 255);
+    outline: none;
+}
+
+#addTasks{
+    position: absolute;
+    right: 0%;
+    top: 0%;
+    height: 100%;
+    width: 10%;
+    border-radius: 30%;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border: none;
+    background-color: pink;
+    font-size: 2.5rem;
+    color: #af14a7;
+    cursor: pointer;
+}
+
+#message{
+    color: green;
+    opacity: 0;
+    transform:   translate(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+
+#message.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#tasksContainer{
+    height: 110%;
+    /* background-color: aqua; */
+    max-width: 110%;
+    padding: 1rem 0.5rem;
+    display: flex;
+    align-items:center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 1rem;
+    overflow: auto;
+}
+
+.tasks{
+    height: 3.5rem;
+    background-color: rgb(244, 174, 215);
+    max-width: 150%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+    color: rgb(28, 24, 24);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.update_delete_container button{
+    height: 2rem;
+    width: 2rem;
+    font-size: 1.5rem;
+    background-color: transparent;
+    border: none;
+}
+
+.update{
+    color: rgb(55, 51, 51);
+    cursor: pointer;
+}
+.delete {
+    color: rgb(209, 10, 10);
+    cursor: pointer;
+}
+
